@@ -189,7 +189,7 @@ else{
 
 When the computer reaches the `if`, it checks the condition. If the condition is **true**, it executes the body of `if` and **ignores** the `else`. If the condition is **false**, it skips the body of `if` and executes the body of `else`. Exactly **one** of the two bodies runs, never both. After that, the program continues with whatever comes after the `else` block.
 
-<figure class="figure"><img src="/images/pl1-c/lecture3_notes-2081d5f3761e8ae98b0b0c8737342c488b3afbbf.png" alt="Exactly one of the two bodies runs, then the program continues." loading="lazy"><figcaption>Exactly one of the two bodies runs, then the program continues.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/if-else-one-body-runs.png" alt="Exactly one of the two bodies runs, then the program continues." loading="lazy"><figcaption>Exactly one of the two bodies runs, then the program continues.</figcaption></figure>
 
 ### Conditions you can write
 
@@ -256,7 +256,7 @@ Then we have to check a condition. **Whenever you arrive at a condition checking
 | **Diamond** | **Checking a condition** (two arms: True and False) | x > y |
 | Arrow | Order of the steps |  |
 
-<figure class="figure"><img src="/images/pl1-c/lecture3_notes-b44988e5b6b64b9df8c4a3c6540eb27412f36f4c.png" alt="Flowchart: print 1 if the first number is bigger, otherwise print 0." loading="lazy"><figcaption>Flowchart: print 1 if the first number is bigger, otherwise print 0.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/if-else-flowchart-first-is-bigger.png" alt="Flowchart: print 1 if the first number is bigger, otherwise print 0." loading="lazy"><figcaption>Flowchart: print 1 if the first number is bigger, otherwise print 0.</figcaption></figure>
 
 ### Pseudocode with conditions
 
@@ -313,7 +313,7 @@ otherwise
     print "Not equal"
 ```
 
-<figure class="figure"><img src="/images/pl1-c/lecture3_notes-025908d05d99cab0ccf9a4ab6e92279ce89f2ac3.png" alt="Flowchart: Equal or Not equal." loading="lazy"><figcaption>Flowchart: Equal or Not equal.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/if-else-flowchart-equal-or-not.png" alt="Flowchart: Equal or Not equal." loading="lazy"><figcaption>Flowchart: Equal or Not equal.</figcaption></figure>
 
 <p class="code-title">equal.c</p>
 
@@ -371,7 +371,7 @@ To check if a number is even, take the number **modulo 2** (`n % 2`) and check i
 
 Here is the full program with the flowchart:
 
-<figure class="figure"><img src="/images/pl1-c/lecture3_notes-80161c4543e84fb9f8d8a05ab4d430f1f270ca41.png" alt="Flowchart: even or odd." loading="lazy"><figcaption>Flowchart: even or odd.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/if-else-flowchart-even-or-odd.png" alt="Flowchart: even or odd." loading="lazy"><figcaption>Flowchart: even or odd.</figcaption></figure>
 
 <p class="code-title">even_odd.c</p>
 
@@ -448,11 +448,11 @@ Start with the easy parts of the flowchart.
 
 **Step 1.** Start, then take `x` as input, then check the first condition, `x > 10`. That is a diamond. If `x > 10` is **false**, we print "World".
 
-<figure class="figure"><img src="/images/pl1-c/lecture3_notes-deb150600ff21ecbb9e2d49f9160f9b8ec32684d.png" alt="Step 1: the False arm of x &gt; 10 is easy. The True arm is not done yet." loading="lazy"><figcaption>Step 1: the False arm of x &gt; 10 is easy. The True arm is not done yet.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/if-else-nested-step-1.png" alt="Step 1: the False arm of x &gt; 10 is easy. The True arm is not done yet." loading="lazy"><figcaption>Step 1: the False arm of x &gt; 10 is easy. The True arm is not done yet.</figcaption></figure>
 
 **Step 2.** If `x > 10` is **true**, we check **another condition**: is `x` even? First we calculate `z = x % 2` (a rectangle). To check a condition, we again draw a diamond with two arms: `z == 0`. If it is true, print "Hello". If it is false, print "World".
 
-<figure class="figure"><img src="/images/pl1-c/lecture3_notes-0d0a3bbcda0e809841b62fdfee8fa547736b0d5f.png" alt="Step 2: the complete flowchart. Each condition has its own diamond." loading="lazy"><figcaption>Step 2: the complete flowchart. Each condition has its own diamond.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/if-else-nested-step-2.png" alt="Step 2: the complete flowchart. Each condition has its own diamond." loading="lazy"><figcaption>Step 2: the complete flowchart. Each condition has its own diamond.</figcaption></figure>
 
 The pseudocode follows the flowchart. The inner `if` is indented one more level because it lives inside the outer `if`:
 
@@ -603,7 +603,7 @@ otherwise
     print "BAD"
 ```
 
-<figure class="figure"><img src="/images/pl1-c/lecture3_notes-e7e7dd56a62d9980a2c91d8ae1d8b02909f5e6dd.png" alt="Flowchart: GOOD only when the area is greater than 10 and less than 200." loading="lazy"><figcaption>Flowchart: GOOD only when the area is greater than 10 and less than 200.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/if-else-flowchart-area-range.png" alt="Flowchart: GOOD only when the area is greater than 10 and less than 200." loading="lazy"><figcaption>Flowchart: GOOD only when the area is greater than 10 and less than 200.</figcaption></figure>
 
 <p class="code-title">area_nested.c</p>
 
@@ -786,7 +786,7 @@ otherwise
     print "not increasing"
 ```
 
-<figure class="figure"><img src="/images/pl1-c/lab3_notes-b25121306ced061d14407251b4fd84a49de1bce7.png" alt="Flowchart: increasing or not increasing." loading="lazy"><figcaption>Flowchart: increasing or not increasing.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/if-else-flowchart-increasing.png" alt="Flowchart: increasing or not increasing." loading="lazy"><figcaption>Flowchart: increasing or not increasing.</figcaption></figure>
 
 <p class="code-title">ex1.c</p>
 
@@ -824,7 +824,7 @@ Always write `a < b && b < c`. (Exercise 14 shows what goes wrong.)
 
 Remember, you can also do this with one condition per diamond, like the area question above. Both are correct:
 
-<figure class="figure"><img src="/images/pl1-c/lab3_notes-2e4999e371c82d03b7ad8a13f33c30e580f876ff.png" alt="The same question with two diamonds (nested if else)." loading="lazy"><figcaption>The same question with two diamonds (nested if else).</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/if-else-nested-two-diamonds.png" alt="The same question with two diamonds (nested if else)." loading="lazy"><figcaption>The same question with two diamonds (nested if else).</figcaption></figure>
 
 <p class="code-title">Nested version (the if else part)</p>
 
@@ -868,7 +868,7 @@ Finding the larger of **two** numbers is easy. With three, think in a different 
 
 1. If `b > c` is true, `b` is the biggest. Otherwise `c` is the biggest. We don't need `a` anymore, because `a` is **out of the competition**.
 
-<figure class="figure"><img src="/images/pl1-c/lab3_notes-ec0f7d673d453c08ddc7cd3a97cff3b611e04c75.png" alt="Flowchart: largest of three. Check a first, then compare only b and c." loading="lazy"><figcaption>Flowchart: largest of three. Check a first, then compare only b and c.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/if-else-flowchart-largest-of-three.png" alt="Flowchart: largest of three. Check a first, then compare only b and c." loading="lazy"><figcaption>Flowchart: largest of three. Check a first, then compare only b and c.</figcaption></figure>
 
 <p class="code-title">Pseudocode</p>
 
@@ -919,7 +919,7 @@ The last two runs have equal numbers. For 5 5 3, `a > b` is false (5 is not grea
 
 You can use nested if else, `&&`, or both. Here is the version with only nesting. First compare `a` and `b`, then compare the winner with `c`:
 
-<figure class="figure"><img src="/images/pl1-c/lab3_notes-f422e6b71b7fc48c90a65f4da68a2cb839de6c70.png" alt="Largest of three with nested if else only." loading="lazy"><figcaption>Largest of three with nested if else only.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/if-else-largest-of-three-nested.png" alt="Largest of three with nested if else only." loading="lazy"><figcaption>Largest of three with nested if else only.</figcaption></figure>
 
 <p class="code-title">ex2_nested.c</p>
 
@@ -1027,7 +1027,7 @@ otherwise
     print "Fail"
 ```
 
-<figure class="figure"><img src="/images/pl1-c/lecture3_notes-2138d78dc69c268f9e0565e0871c8758524ed6a0.png" alt="Flowchart: Pass or Fail." loading="lazy"><figcaption>Flowchart: Pass or Fail.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/if-else-flowchart-pass-or-fail.png" alt="Flowchart: Pass or Fail." loading="lazy"><figcaption>Flowchart: Pass or Fail.</figcaption></figure>
 
 <p class="code-title">ex1.c</p>
 
@@ -1085,7 +1085,7 @@ otherwise
     print "Odd"
 ```
 
-<figure class="figure"><img src="/images/pl1-c/lecture3_notes-77847795a2fb57bc9dc6fbaaa5b205becd1c5f91.png" alt="Flowchart: Even or Odd." loading="lazy"><figcaption>Flowchart: Even or Odd.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/if-else-flowchart-even-or-odd-exercise.png" alt="Flowchart: Even or Odd." loading="lazy"><figcaption>Flowchart: Even or Odd.</figcaption></figure>
 
 <p class="code-title">ex2.c</p>
 
@@ -1144,7 +1144,7 @@ otherwise
     print y
 ```
 
-<figure class="figure"><img src="/images/pl1-c/lecture3_notes-590c05277e6d3a195090a6c88061afc040cbae44.png" alt="Flowchart: print the larger of two numbers." loading="lazy"><figcaption>Flowchart: print the larger of two numbers.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/if-else-flowchart-larger-of-two.png" alt="Flowchart: print the larger of two numbers." loading="lazy"><figcaption>Flowchart: print the larger of two numbers.</figcaption></figure>
 
 <p class="code-title">ex3.c</p>
 
@@ -1315,7 +1315,7 @@ otherwise
     print "Not teen"
 ```
 
-<figure class="figure"><img src="/images/pl1-c/lecture3_notes-91657d55f52002e427e77a1bdaa7be94793322b0.png" alt="Flowchart: Teen or Not teen (one condition per diamond)." loading="lazy"><figcaption>Flowchart: Teen or Not teen (one condition per diamond).</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/if-else-flowchart-teen-or-not.png" alt="Flowchart: Teen or Not teen (one condition per diamond)." loading="lazy"><figcaption>Flowchart: Teen or Not teen (one condition per diamond).</figcaption></figure>
 
 <p class="code-title">ex6.c</p>
 
@@ -1391,7 +1391,7 @@ otherwise
     print n
 ```
 
-<figure class="figure"><img src="/images/pl1-c/lecture3_notes-3f3896e9986b1510268328568e6a7fd54c556ce9.png" alt="Flowchart: FizzBuzz. The code joins the two diamonds with &amp;&amp;." loading="lazy"><figcaption>Flowchart: FizzBuzz. The code joins the two diamonds with &amp;&amp;.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/if-else-flowchart-fizzbuzz.png" alt="Flowchart: FizzBuzz. The code joins the two diamonds with &amp;&amp;." loading="lazy"><figcaption>Flowchart: FizzBuzz. The code joins the two diamonds with &amp;&amp;.</figcaption></figure>
 
 <p class="code-title">ex7.c</p>
 
@@ -1451,7 +1451,7 @@ otherwise
         print "Weekday"
 ```
 
-<figure class="figure"><img src="/images/pl1-c/lecture3_notes-91ae1258ac471d997c2d6b69aa3c9fd8fe513a2d.png" alt="Flowchart: with OR, the second condition is checked on the False arm of the first." loading="lazy"><figcaption>Flowchart: with OR, the second condition is checked on the False arm of the first.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/if-else-flowchart-or-condition.png" alt="Flowchart: with OR, the second condition is checked on the False arm of the first." loading="lazy"><figcaption>Flowchart: with OR, the second condition is checked on the False arm of the first.</figcaption></figure>
 
 <p class="code-title">ex8.c</p>
 
@@ -1611,7 +1611,7 @@ otherwise
     print "not decreasing"
 ```
 
-<figure class="figure"><img src="/images/pl1-c/lab3_notes-febb8a9fd371238e3e3d94ad9d1e10d2a3585aaf.png" alt="Flowchart: decreasing or not decreasing." loading="lazy"><figcaption>Flowchart: decreasing or not decreasing.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/if-else-flowchart-decreasing.png" alt="Flowchart: decreasing or not decreasing." loading="lazy"><figcaption>Flowchart: decreasing or not decreasing.</figcaption></figure>
 
 <p class="code-title">ex11.c</p>
 
@@ -1669,7 +1669,7 @@ otherwise
         print c
 ```
 
-<figure class="figure"><img src="/images/pl1-c/lab3_notes-13297c46cfa8de7a095ea10d5739be0ba7b00182.png" alt="Flowchart: smallest of three. Check a first, then compare only b and c." loading="lazy"><figcaption>Flowchart: smallest of three. Check a first, then compare only b and c.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/if-else-flowchart-smallest-of-three.png" alt="Flowchart: smallest of three. Check a first, then compare only b and c." loading="lazy"><figcaption>Flowchart: smallest of three. Check a first, then compare only b and c.</figcaption></figure>
 
 <p class="code-title">ex12_smallest.c</p>
 
@@ -1729,7 +1729,7 @@ The brackets around the `&&` part are not strictly needed (`&&` is done before `
 
 For the flowchart, keep one simple check per diamond. Check the biggest rule first (400), then 100, then 4:
 
-<figure class="figure"><img src="/images/pl1-c/lab3_notes-0384dadf6b5da16710d75e708651faa3a960bec0.png" alt="Flowchart: leap year, one check per diamond." loading="lazy"><figcaption>Flowchart: leap year, one check per diamond.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/if-else-flowchart-leap-year.png" alt="Flowchart: leap year, one check per diamond." loading="lazy"><figcaption>Flowchart: leap year, one check per diamond.</figcaption></figure>
 
 <p class="code-title">Pseudocode</p>
 

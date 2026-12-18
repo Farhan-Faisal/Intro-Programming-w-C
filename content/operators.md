@@ -188,7 +188,7 @@ This is tricky, especially because of the `z` line. **This is where the differen
 
 </div></aside>
 
-<figure class="figure"><img src="/images/pl1-c/lab2_notes-052356e2dfadf3d80e35450903ee194cf0022a42.png" alt="Applying the rule to z = 2 + ++x * y-- + 10;" loading="lazy"><figcaption>Applying the rule to z = 2 + ++x * y-- + 10;</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/operators-precedence-worked-example.png" alt="Applying the rule to z = 2 + ++x * y-- + 10;" loading="lazy"><figcaption>Applying the rule to z = 2 + ++x * y-- + 10;</figcaption></figure>
 
 For the line in the figure above, with x = 40 and y = 10: `++x` makes x = 41 first, then z = 2 + (41 * 10) + 10 = **422**, then `y--` makes y = 9.
 
@@ -271,7 +271,7 @@ When you see the `?` and `:` signs, follow this procedure:
 
 1. If the condition is **true**, `y` gets the value **after the** `?`, in this case 20.
 
-<figure class="figure"><img src="/images/pl1-c/lab2_notes-3a61dbfe97f9d2cb32da3fd3f5c31e3849aaa58e.png" alt="How the ternary operator chooses a value." loading="lazy"><figcaption>How the ternary operator chooses a value.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/operators-ternary-choice.png" alt="How the ternary operator chooses a value." loading="lazy"><figcaption>How the ternary operator chooses a value.</figcaption></figure>
 
 Now with `x <= 9` as the condition:
 

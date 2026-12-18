@@ -11,7 +11,7 @@ number = 10
 
 When we create a variable, it is stored in **RAM**. We can imagine RAM as a huge collection of small boxes. Each box is called a **memory unit**, and in our model **one memory unit = one byte** (a byte is the smallest piece of memory that has an address).
 
-<figure class="figure"><img src="/images/pl1-c/lecture3_memory_notes-f534fcce9c7040173b01f2e2c1e520834fd86237.png" alt="RAM as a column of memory units. Each one is 1 byte and has its own address." loading="lazy"><figcaption>RAM as a column of memory units. Each one is 1 byte and has its own address.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/memory-ram-units.png" alt="RAM as a column of memory units. Each one is 1 byte and has its own address." loading="lazy"><figcaption>RAM as a column of memory units. Each one is 1 byte and has its own address.</figcaption></figure>
 
 Every memory unit has its own **address**. Think of the address as the house number of that box. No two memory units have the same address.
 
@@ -60,7 +60,7 @@ int main(){
 
 So a `char` takes 1 memory unit, an `int` takes 4 and a `double` takes 8.
 
-<figure class="figure"><img src="/images/pl1-c/lecture3_memory_notes-6cf6161fc34189d5b4287d325e96868beebf5f87.png" alt="A char takes 1 byte, an int 4 bytes and a double 8 bytes. The address of each is its first byte." loading="lazy"><figcaption>A char takes 1 byte, an int 4 bytes and a double 8 bytes. The address of each is its first byte.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/memory-type-sizes.png" alt="A char takes 1 byte, an int 4 bytes and a double 8 bytes. The address of each is its first byte." loading="lazy"><figcaption>A char takes 1 byte, an int 4 bytes and a double 8 bytes. The address of each is its first byte.</figcaption></figure>
 
 <aside class="callout callout-key"><p class="callout-title">Address of a variable</p><div class="callout-body">
 
@@ -115,7 +115,7 @@ int numbers[5] = {10, 20, 30, 40, 50};
 
 Each `int` needs 4 bytes, so 5 elements need 5 × 4 = **20 bytes**. If `numbers[0]` starts at 0x40:
 
-<figure class="figure"><img src="/images/pl1-c/lecture3_memory_notes-51098dcdb5121822fa2335ba40451d3b02a722dc.png" alt="An int array in RAM. Each element is a block of 4 memory units." loading="lazy"><figcaption>An int array in RAM. Each element is a block of 4 memory units.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/memory-int-array-in-ram.png" alt="An int array in RAM. Each element is a block of 4 memory units." loading="lazy"><figcaption>An int array in RAM. Each element is a block of 4 memory units.</figcaption></figure>
 
 | **Element** | **Value** | **Occupies** | **Address (first byte)** |
 |---|---|---|---|
@@ -230,7 +230,7 @@ p = &x;
 
 `p = &x;` means: store the address of x inside p. We say **p points to x**. Remember, `p` is also a variable, so it is stored somewhere in RAM and has its **own** address. Suppose `x` is at 0x40 and `p` is at 0x90:
 
-<figure class="figure"><img src="/images/pl1-c/lecture3_memory_notes-927a604f6446c04d2d924b7cf4256b5c16effcee.png" alt="p is stored at 0x90 and holds 0x40, the address of x." loading="lazy"><figcaption>p is stored at 0x90 and holds 0x40, the address of x.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/memory-pointer-holds-address.png" alt="p is stored at 0x90 and holds 0x40, the address of x." loading="lazy"><figcaption>p is stored at 0x90 and holds 0x40, the address of x.</figcaption></figure>
 
 To get the value that `p` points to, we put `*` in front of it. `*p` means: **go to the address stored in p, and get the value there**. This is called **dereferencing**.
 

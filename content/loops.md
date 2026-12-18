@@ -264,7 +264,7 @@ int main(){
 
 <figure class="terminal"><figcaption class="terminal-bar"><span class="terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Terminal output (45 lines in total, shortened)</span></figcaption><pre>Your Name&#10;Your Name&#10;Your Name&#10;...&#10;Your Name</pre></figure>
 
-<figure class="figure"><img src="/images/pl1-c/lab5_notes-image1.png" alt="Flowchart for Question 1. The arrow from i++ goes back up to the condition: that is the loop." loading="lazy"><figcaption>Flowchart for Question 1. The arrow from i++ goes back up to the condition: that is the loop.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/loops-flowchart-question-1.png" alt="Flowchart for Question 1. The arrow from i++ goes back up to the condition: that is the loop." loading="lazy"><figcaption>Flowchart for Question 1. The arrow from i++ goes back up to the condition: that is the loop.</figcaption></figure>
 
 ### The same loop with for
 
@@ -335,7 +335,7 @@ int main(){
 
 <figure class="terminal"><figcaption class="terminal-bar"><span class="terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Terminal output (11 lines)</span></figcaption><pre>20&#10;21&#10;22&#10;23&#10;24&#10;25&#10;26&#10;27&#10;28&#10;29&#10;30</pre></figure>
 
-<figure class="figure"><img src="/images/pl1-c/lab5_notes-image2.png" alt="Flowchart for Question 2." loading="lazy"><figcaption>Flowchart for Question 2.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/loops-flowchart-question-2.png" alt="Flowchart for Question 2." loading="lazy"><figcaption>Flowchart for Question 2.</figcaption></figure>
 
 ## Question 3: Still Scenario 2 (Range)
 
@@ -404,7 +404,7 @@ int main(){
 
 The first number printed is **6**: 5 is in the range but it is odd. The last is **100**, because `<=` includes the upper limit. That is 48 numbers in total.
 
-<figure class="figure"><img src="/images/pl1-c/lab5_notes-image3.png" alt="Flowchart for Question 3. i++ is outside the if, so it runs for odd and even numbers." loading="lazy"><figcaption>Flowchart for Question 3. i++ is outside the if, so it runs for odd and even numbers.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/loops-flowchart-question-3.png" alt="Flowchart for Question 3. i++ is outside the if, so it runs for odd and even numbers." loading="lazy"><figcaption>Flowchart for Question 3. i++ is outside the if, so it runs for odd and even numbers.</figcaption></figure>
 
 <aside class="callout callout-warn"><p class="callout-title">Remember</p><div class="callout-body">
 

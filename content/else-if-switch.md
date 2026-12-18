@@ -92,7 +92,7 @@ int main(){
 
 `else if` makes the code **cleaner** when we have sequential conditions. The program does exactly the same thing as the nested version, and the flowchart is exactly the same too:
 
-<figure class="figure"><img src="/images/pl1-c/lecture4_notes-e7f519e6e361c73d9bf2630035bdf057ce47ba04.png" alt="Flowchart for both versions. Each new diamond is on the False arm of the one before." loading="lazy"><figcaption>Flowchart for both versions. Each new diamond is on the False arm of the one before.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/else-if-flowchart-both-versions.png" alt="Flowchart for both versions. Each new diamond is on the False arm of the one before." loading="lazy"><figcaption>Flowchart for both versions. Each new diamond is on the False arm of the one before.</figcaption></figure>
 
 ### How else if runs
 
@@ -139,7 +139,7 @@ if number is 7, print "Saturday"
 else, print "Invalid"
 ```
 
-<figure class="figure"><img src="/images/pl1-c/lecture4_notes-ecefdd016a7d7b947d77e68fbf22c62d218700a3.png" alt="Flowchart: day of the week. Seven diamonds chained on the False arms, then Invalid." loading="lazy"><figcaption>Flowchart: day of the week. Seven diamonds chained on the False arms, then Invalid.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/else-if-flowchart-day-of-week.png" alt="Flowchart: day of the week. Seven diamonds chained on the False arms, then Invalid." loading="lazy"><figcaption>Flowchart: day of the week. Seven diamonds chained on the False arms, then Invalid.</figcaption></figure>
 
 Here is the solution:
 
@@ -523,7 +523,7 @@ otherwise
     print "F"
 ```
 
-<figure class="figure"><img src="/images/pl1-c/lecture4_notes-70ef8e409fcd1f45b3f8b84f62daec62e2f462e4.png" alt="Flowchart: grades with else if." loading="lazy"><figcaption>Flowchart: grades with else if.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/else-if-flowchart-grades.png" alt="Flowchart: grades with else if." loading="lazy"><figcaption>Flowchart: grades with else if.</figcaption></figure>
 
 <p class="code-title">ex1.c</p>
 

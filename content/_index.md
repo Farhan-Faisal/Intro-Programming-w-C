@@ -26,7 +26,7 @@ Connect a light bulb to this circuit and you have a very simple "program" with e
 
 - `0` means light **off**
 
-<figure class="figure"><img src="/images/pl1-c/lecture1_notes-image1.png" alt="One transistor, two commands. Gate = 1 lets current flow; gate = 0 stops it." loading="lazy"><figcaption>One transistor, two commands. Gate = 1 lets current flow; gate = 0 stops it.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/getting-started-transistor-light-switch.png" alt="One transistor, two commands. Gate = 1 lets current flow; gate = 0 stops it." loading="lazy"><figcaption>One transistor, two commands. Gate = 1 lets current flow; gate = 0 stops it.</figcaption></figure>
 
 ### More transistors, more commands
 
@@ -99,7 +99,7 @@ printf("Hello");     // C
 print("Hello")       # Python
 ```
 
-<figure class="figure"><img src="/images/pl1-c/lecture1_notes-image2.png" alt="The three families of languages. The more English, the higher the level." loading="lazy"><figcaption>The three families of languages. The more English, the higher the level.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/getting-started-language-families.png" alt="The three families of languages. The more English, the higher the level." loading="lazy"><figcaption>The three families of languages. The more English, the higher the level.</figcaption></figure>
 
 <aside class="callout callout-check"><p class="callout-title">Knowledge Check</p><div class="callout-body">
 
@@ -123,7 +123,7 @@ print("Hello")       # Python
 
 Within high-level languages, not all have the same amount of English. Some are higher level and some are lower level. For example, among the languages we listed, **Python has the most English** and **Fortran has the least**.
 
-<figure class="figure"><img src="/images/pl1-c/lecture1_notes-image3.png" alt="Even among high-level languages, some are higher than others." loading="lazy"><figcaption>Even among high-level languages, some are higher than others.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/getting-started-high-level-languages.png" alt="Even among high-level languages, some are higher than others." loading="lazy"><figcaption>Even among high-level languages, some are higher than others.</figcaption></figure>
 
 ### Procedural vs object-oriented languages
 
@@ -160,7 +160,7 @@ If we code in a high-level language like C, the computer **cannot understand it*
 
 - Languages like **Python** that use an **interpreter** for this conversion are **interpreted languages**.
 
-<figure class="figure"><img src="/images/pl1-c/lecture1_notes-image4.png" alt="A compiler translates the whole program at once; an interpreter translates line by line." loading="lazy"><figcaption>A compiler translates the whole program at once; an interpreter translates line by line.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/getting-started-compiler-vs-interpreter.png" alt="A compiler translates the whole program at once; an interpreter translates line by line." loading="lazy"><figcaption>A compiler translates the whole program at once; an interpreter translates line by line.</figcaption></figure>
 
 |  | **Compiler** | **Interpreter** |
 |---|---|---|
@@ -196,7 +196,7 @@ After you finish writing your code, the computer still **cannot run it**, becaus
 
 If we run gcc on your `.c` file (the **source file**), we get an **executable file**. On Windows, the executable ends with `.exe`. It contains machine code, which the computer can run.
 
-<figure class="figure"><img src="/images/pl1-c/lecture1_notes-image5.png" alt="The path from source file to output." loading="lazy"><figcaption>The path from source file to output.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/getting-started-source-to-output.png" alt="The path from source file to output." loading="lazy"><figcaption>The path from source file to output.</figcaption></figure>
 
 | **File** | **Contains** | **Who can understand it** |
 |---|---|---|
@@ -386,7 +386,7 @@ Capital and small letters are different in C. `printf` works, but `Printf` or `P
 
 ### Putting it all together
 
-<figure class="figure"><img src="/images/pl1-c/lecture1_notes-image6.png" alt="The parts of a C program." loading="lazy"><figcaption>The parts of a C program.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/getting-started-parts-of-a-c-program.png" alt="The parts of a C program." loading="lazy"><figcaption>The parts of a C program.</figcaption></figure>
 
 ### Common mistakes
 

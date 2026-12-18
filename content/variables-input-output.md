@@ -132,7 +132,7 @@ float m = 99.5;     // initialization: create and give a value in one line
 | Assignment | Gives an existing variable a value | `x = 10;` |
 | Initialization | Declaration and assignment on the same line | `float m = 99.5;` |
 
-<figure class="figure"><img src="/images/pl1-c/lab1_notes-f0ae614efc5934a4d3ef44732defd030e12ad7ce.png" alt="Variables as named boxes. Each one has a name, a type and a value." loading="lazy"><figcaption>Variables as named boxes. Each one has a name, a type and a value.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/variables-named-boxes.png" alt="Variables as named boxes. Each one has a name, a type and a value." loading="lazy"><figcaption>Variables as named boxes. Each one has a name, a type and a value.</figcaption></figure>
 
 ## Doing Math with Variables
 
@@ -224,7 +224,7 @@ printf("The value of y is %f \n", y);
 
 **Remember: the variable's value goes in the placeholder.** Everything else between the quotes is printed exactly as written.
 
-<figure class="figure"><img src="/images/pl1-c/lab1_notes-796df33ee8043eb3890e5f37940d629c330f679d.png" alt="The value of y replaces %f when the line is printed." loading="lazy"><figcaption>The value of y replaces %f when the line is printed.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/variables-placeholder-replaced.png" alt="The value of y replaces %f when the line is printed." loading="lazy"><figcaption>The value of y replaces %f when the line is printed.</figcaption></figure>
 
 ### More than one placeholder
 
@@ -297,7 +297,7 @@ scanf("%i", &R1);
 
 When the program reaches this line, the **cursor gets stuck in the terminal**, waiting. When the user types a number and presses Enter, that number becomes the value of `R1`.
 
-<figure class="figure"><img src="/images/pl1-c/lecture2_notes-5786707f25a554f7a35412db054e20d2ef9cc4a5.png" alt="scanf takes what the user types and stores it in the variable." loading="lazy"><figcaption>scanf takes what the user types and stores it in the variable.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/variables-scanf-stores-input.png" alt="scanf takes what the user types and stores it in the variable." loading="lazy"><figcaption>scanf takes what the user types and stores it in the variable.</figcaption></figure>
 
 ### The two scanf rules
 
@@ -468,7 +468,7 @@ printf("The value of perimeter is %f\n", perimeter);
 
 The question above gave you the **steps** for solving the problem. Usually the steps are not given, and you have to work them out yourself. Here is how.
 
-<figure class="figure"><img src="/images/pl1-c/lecture2_notes-3d528a17a74badd01bac35c77f74c7710dff3f93.png" alt="From question to code." loading="lazy"><figcaption>From question to code.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/variables-question-to-code.png" alt="From question to code." loading="lazy"><figcaption>From question to code.</figcaption></figure>
 
 ### Work out what you need
 
@@ -507,11 +507,11 @@ After we write the pseudocode, we make a **diagram to visualize the steps**. Thi
 
 - **Arrows** connect the blocks in the order the steps happen.
 
-<figure class="figure"><img src="/images/pl1-c/lecture2_notes-7655df27ff81f8637ce8c2b820185546fed44880.png" alt="The flowchart shapes we use so far." loading="lazy"><figcaption>The flowchart shapes we use so far.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/variables-flowchart-shapes.png" alt="The flowchart shapes we use so far." loading="lazy"><figcaption>The flowchart shapes we use so far.</figcaption></figure>
 
 Here is the flowchart for the perimeter problem. Each line of the pseudocode became one block:
 
-<figure class="figure"><img src="/images/pl1-c/lecture2_notes-9ac00f75a760729d3340ccbe21739d022aeaa951.png" alt="Flowchart: perimeter of a rectangle." loading="lazy"><figcaption>Flowchart: perimeter of a rectangle.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/variables-flowchart-rectangle-perimeter.png" alt="Flowchart: perimeter of a rectangle." loading="lazy"><figcaption>Flowchart: perimeter of a rectangle.</figcaption></figure>
 
 ### Then the code
 
@@ -899,7 +899,7 @@ Two things to notice: the int is called `farhan` (any valid name works), and the
 
 A complete solution showing the question, the steps, the flowchart and the code.
 
-<figure class="figure"><img src="/images/pl1-c/lecture2_notes-0c2009bc75038399321c4786795817d9e69c30c3.png" alt="Flowchart for Sample 2." loading="lazy"><figcaption>Flowchart for Sample 2.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/variables-flowchart-sample-2.png" alt="Flowchart for Sample 2." loading="lazy"><figcaption>Flowchart for Sample 2.</figcaption></figure>
 
 <p class="code-title">sample2_scanf_printf.c</p>
 
@@ -1229,7 +1229,7 @@ Write a program to calculate the **area of a right-angled triangle**. Write the 
 4. print area (I/O)
 ```
 
-<figure class="figure"><img src="/images/pl1-c/lab2_notes-517ee254b85853b2adc4a39ea3aa2185488edf39.png" alt="Flowchart: area of a right-angled triangle." loading="lazy"><figcaption>Flowchart: area of a right-angled triangle.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/variables-flowchart-triangle-area.png" alt="Flowchart: area of a right-angled triangle." loading="lazy"><figcaption>Flowchart: area of a right-angled triangle.</figcaption></figure>
 
 <p class="code-title">ex7.c</p>
 
@@ -1275,7 +1275,7 @@ Write a program to calculate the **circumference of a circle**. Write the pseudo
 3. Print cir (I/O)
 ```
 
-<figure class="figure"><img src="/images/pl1-c/lecture2_notes-0feb59539652b560dba37201e5c23d79529e9ef1.png" alt="Flowchart: circumference of a circle." loading="lazy"><figcaption>Flowchart: circumference of a circle.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/variables-flowchart-circle-circumference.png" alt="Flowchart: circumference of a circle." loading="lazy"><figcaption>Flowchart: circumference of a circle.</figcaption></figure>
 
 <p class="code-title">ex8.c</p>
 
@@ -1400,7 +1400,7 @@ Write a program that takes the **voltage V** and **resistance R** of a circuit a
 4. Print I (I/O)
 ```
 
-<figure class="figure"><img src="/images/pl1-c/lecture2_notes-ec52427d3d3f2b36727592c0a1ac5e43276c94d5.png" alt="Flowchart: current from Ohm&#x27;s law." loading="lazy"><figcaption>Flowchart: current from Ohm&#x27;s law.</figcaption></figure>
+<figure class="figure"><img src="/images/pl1-c/variables-flowchart-ohms-law.png" alt="Flowchart: current from Ohm&#x27;s law." loading="lazy"><figcaption>Flowchart: current from Ohm&#x27;s law.</figcaption></figure>
 
 <p class="code-title">ex10.c</p>
 
