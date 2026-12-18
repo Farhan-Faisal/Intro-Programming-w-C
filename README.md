@@ -1,6 +1,6 @@
 # 💻 Introduction to Programming with C
 
-Notes, worked examples and exercises for learning to program in C, from your first `printf` to operators, decisions, loops, arrays, strings, memory and pointers, and functions. The material largely follows what I taught in CSC 2113 Programming Language 1 at American International University-Bangladesh (AIUB) in Fall 2026.
+Notes, worked examples and exercises for learning to program in C, from your first `printf` to operators, decisions, loops, arrays, strings, memory and pointers, and functions. The material largely follows what I taught in [CSC 2113 Programming Language 1](https://www.aiub.edu/faculties/engg/departments/eee/program/undergraduate-program/course-description) at [American International University-Bangladesh (AIUB)](https://www.aiub.edu) in Fall 2026.
 
 ## 🛠️ Built with
 
