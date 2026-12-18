@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}{{ section.extra.course_code }} {{ section.extra.course_title }} | {{ config.extra.author }}{% endblock title %}
+{% block description %}{{ config.description }}{% endblock description %}
+{% block body %}
+{%- set cur = section -%}
+{%- set home = section -%}
+{%- set prev = false -%}
+{%- set next = section.pages | first -%}
+{% include "partials/topic-layout.html" %}
+{% endblock body %}

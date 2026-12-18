@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="{{ config.default_language }}" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{{ config.title }} | {{ config.extra.author }}{% endblock title %}</title>
+  <meta name="description" content="{% block description %}{{ config.description }}{% endblock description %}">
+  <meta name="theme-color" content="#14161a">
+  <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a href="/" class="brand">
+        <span class="brand-mark" aria-hidden="true">{ }</span>
+        <span><strong>{{ config.title }}</strong><span class="brand-author">{{ config.extra.author }}</span><small>{{ config.extra.course_line }}</small></span>
+      </a>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch colour theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+      </button>
+    </div>
+  </header>
+  {% block body %}{% endblock body %}
+  <footer class="site-footer"><p>© {{ now() | date(format="%Y") }} {{ config.extra.author }}</p></footer>
+  <script src="/js/highlight.min.js"></script>
+  <script>
+    (function () {
+      if (window.hljs) {
+        document.querySelectorAll("pre > code[data-lang]").forEach(function (el) {
+          var lang = el.getAttribute("data-lang");
+          if (lang === "txt" || !window.hljs.getLanguage(lang)) return;
+          el.classList.add("language-" + lang);
+          window.hljs.highlightElement(el);
+        });
+      }
+      var root = document.documentElement;
+      function current() {
+        var t = root.dataset.theme;
+        if (t === "light" || t === "dark") return t;
+        return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      var active = document.querySelector(".topic-nav .topic-tab.active");
+      var strip = document.querySelector(".topic-nav ol");
+      if (active && strip && strip.scrollWidth > strip.clientWidth) {
+        strip.scrollLeft = active.parentElement.offsetLeft - (strip.clientWidth - active.offsetWidth) / 2;
+      }
+      document.getElementById("theme-toggle").addEventListener("click", function () {
+        var next = current() === "dark" ? "light" : "dark";
+        root.dataset.theme = next;
+        try { localStorage.setItem("theme", next); } catch (e) {}
+      });
+    })();
+  </script>
+</body>
+</html>
