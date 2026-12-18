@@ -27,7 +27,8 @@ This site was my attempt at learning Zola and hosting something on my own domain
 ├── static/
 │   ├── css/site.css     all styling, dark and light
 │   ├── images/pl1-c/    figures used in the notes
-│   └── js/              highlight.js
+│   ├── js/              highlight.js
+│   └── favicon.*        site icon
 ├── build.sh             downloads Zola and builds the site on Vercel
 ├── vercel.json          Vercel settings
 └── LICENSE
